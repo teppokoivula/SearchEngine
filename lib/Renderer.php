@@ -310,7 +310,7 @@ class Renderer extends Base {
 
         // Render individual list items.
         foreach ($query->results as $result) {
-            $group_name = null;
+            $group_name = '';
             if ($group_by !== null && strpos($group_by, '.')) {
                 $group_name = (string) $result->getDot($group_by);
             } else if ($group_by !== null) {
